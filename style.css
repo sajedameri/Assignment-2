@@ -79,3 +79,8 @@ background-repeat: no-repeat;
 .microphone{
   align-items: center;
 }
+.hading-tittle{
+  font-size: 45px;
+  font-weight: 900;
+  text-align: center;
+}
